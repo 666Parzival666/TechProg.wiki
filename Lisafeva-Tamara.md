@@ -4,6 +4,6 @@
 
 Ссылка на [Git](https://github.com/LisafevaTamara)
 
-## Сделал:
+## Сделала:
 
 1. Создание wiki.
