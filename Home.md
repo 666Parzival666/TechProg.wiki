@@ -1,3 +1,4 @@
+# Welcome to the TechProg wiki!
 ## Команда проекта:
 [Дыбова Ярослава](https://github.com/666Parzival666/TechProg/wiki/Dybova) — ...
 
