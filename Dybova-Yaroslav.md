@@ -2,7 +2,7 @@
 
 Дыбова Ярослава - +... dibova.yaroslava@yandex.ru
 
-Сылка на [Git](https://github.com/YaraDybova)
+Ссылка на [Git](https://github.com/YaraDybova)
 
 ## Сделала:
 
