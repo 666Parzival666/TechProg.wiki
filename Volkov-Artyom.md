@@ -5,3 +5,5 @@
 Ссылка на [Git](https://github.com/OutMeister)
 
 ##  Сделал:
+
+1. Создание сервера на QT.
