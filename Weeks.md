@@ -1,4 +1,3 @@
-# Welcome to the TechProg wiki!
 ## Неделя 1
 1. Создание wiki
 
