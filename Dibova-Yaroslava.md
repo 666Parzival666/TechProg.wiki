@@ -1,6 +1,6 @@
 ## Краткая информация:
 
-Дыбова Ярослава - +... dibova.yaroslava@yandex.ru
+Дыбова Ярослава - +7 (915)542-59-84 dibova.yaroslava@yandex.ru
 
 Ссылка на [Git](https://github.com/YaraDybova)
 
