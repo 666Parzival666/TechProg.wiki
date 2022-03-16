@@ -1,4 +1,7 @@
 # Welcome to the TechProg wiki!
+
+### Выполненная [работа](https://github.com/666Parzival666/TechProg/wiki/Weeks) по неделям.
+
 ## Команда проекта:
 [Дыбова Ярослава](https://github.com/666Parzival666/TechProg/wiki/Dybova-Yaroslav) — ...
 
