@@ -1,6 +1,6 @@
 ##  Краткая информация:
 
-Артем Волков - номер artemio03@mail.ru
+Артем Волков - номер 8 (983) 207-04-41 artemio03@mail.ru
 
 Ссылка на [Git](https://github.com/OutMeister)
 
