@@ -7,10 +7,10 @@
 ### Выполненная [работа](https://github.com/666Parzival666/TechProg/wiki/Weeks) по неделям.
 
 ## Команда проекта:
-[Дыбова Ярослава](https://github.com/666Parzival666/TechProg/wiki/Dibova-Yaroslava) — ...
+[Дыбова Ярослава](https://github.com/666Parzival666/TechProg/wiki/Dibova-Yaroslava) — Главный разработчик
 
-[Непомнящих Игорь](https://github.com/666Parzival666/TechProg/wiki/Nepomnyashikh-Igor) — ...
+[Непомнящих Игорь](https://github.com/666Parzival666/TechProg/wiki/Nepomnyashikh-Igor) — Разработчик
 
-[Волков Артём](https://github.com/666Parzival666/TechProg/wiki/Volkov-Artyom) — ...
+[Волков Артём](https://github.com/666Parzival666/TechProg/wiki/Volkov-Artyom) — Тестировщик
 
-[Лисафьева Тамара](https://github.com/666Parzival666/TechProg/wiki/Lisafeva-Tamara) — ...
+[Лисафьева Тамара](https://github.com/666Parzival666/TechProg/wiki/Lisafeva-Tamara) — Документовед
