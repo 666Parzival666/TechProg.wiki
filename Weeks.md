@@ -5,4 +5,4 @@
 2. Создание сервера в Qt
 
 ## Неделя 3
-3. Создание [диаграммы](https://github.com/666Parzival666/TechProg/wiki/Repository-structure)
+3. Создание [структуры](https://github.com/666Parzival666/TechProg/wiki/Repository-structure) репозитория
